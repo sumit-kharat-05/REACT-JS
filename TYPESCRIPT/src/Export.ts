@@ -1,0 +1,1 @@
+export const arr:(string | number) [] = ["Sumit",67,"Omkar",66,"Pranav",68,"Kaiwalya",65]
