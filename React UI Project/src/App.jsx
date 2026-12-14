@@ -123,14 +123,36 @@
 
 import Section1 from "./Components/Section1/Section1";
 import Section2 from "./Components/Section2/Section2";
-
+const user = [
+  {
+    id:1,
+    img: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    intro:
+      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque officiis, rerum porro aliquid voluptas velit.",
+    tag: "Satisfied",
+  },
+  {
+    id:2,
+    img: "https://media.istockphoto.com/id/2283131359/photo/diverse-coworkers-collaborating-on-digital-project-in-modern-office.webp?a=1&b=1&s=612x612&w=0&k=20&c=GymajEFSw2aCkAiXZoGjF2Fm7wNsL3UqJ1k6_yvIkJ4=",
+    intro:
+      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque officiis, rerum porro aliquid voluptas velit.",
+    tag: "UnderServed",
+  },
+  {
+    id:3,
+    img: "https://images.unsplash.com/photo-1579389083395-4507e98b5e67?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    intro:
+      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque officiis, rerum porro aliquid voluptas velit.",
+    tag: "UnderBanked",
+  },
+];
 const App = () => {
   return (
     <div>
-     <Section1/>
-     <Section2/>
+      <Section1 user = {user} />
+      <Section2 />
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;

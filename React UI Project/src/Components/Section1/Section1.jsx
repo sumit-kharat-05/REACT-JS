@@ -1,11 +1,11 @@
 import Navbar from "./Navbar";
 import Page1content from "./Page1content";
 
-const section1 = () => {
+const section1 = (props) => {
   return (
     <div>
       <Navbar />
-      <Page1content/>
+      <Page1content user={props.user}/>
     </div>
   );
 };
