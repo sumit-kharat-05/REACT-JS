@@ -1,0 +1,9 @@
+
+
+const Home = () => {
+  return (
+    <div><h1 className="text-8xl ml-160 pt-70 text-black">Home</h1></div>
+  )
+}
+
+export default Home
